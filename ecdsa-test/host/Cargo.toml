@@ -1,0 +1,18 @@
+[package]
+name = "host"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+methods = { path = "../methods" }
+risc0-zkvm = { version = "^2.1.0" }
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+serde = "1.0"
+k256 = { version = "=0.13.1", features = ["arithmetic", "serde", "expose-field", "std", "ecdsa"], default_features = false }
+rand_core = "0.6.4"
+risc0-groth16 = "2.0.1"
+risc0-zkp = "2.0.1"
+hex = "0.4.3"
+ark-groth16 = { version = "0.5", default-features = false }
+anyhow = { version = "1.0", default-features = false }
+ark-bn254 = "0.5.0"
